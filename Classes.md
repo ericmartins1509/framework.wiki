@@ -1,0 +1,1 @@
+Estrutura básica de Classes, propriedades e suas dependências
