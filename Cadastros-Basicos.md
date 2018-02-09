@@ -1,6 +1,6 @@
 # Cadastros que sempre existirão e possuem diversas funções no projeto.
 
-*## TipoDocumento (CadastroMestre) - Cadastra os tipos de documentos que poderão ser utilizados no sistema.
+* ## TipoDocumento (CadastroMestre) - Cadastra os tipos de documentos que poderão ser utilizados no sistema.
 
 Exemplo de utilização - cadastrar origens de nomes (RG, CPF, CNPJ, etc).
 
