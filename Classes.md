@@ -18,7 +18,7 @@ Exemplo de utilização - Cadastro de moeda
 ## CadastroDetalhe (CadastroMestre) - Entidade de cadastro que possui um mestre.
 * Meste (cadastroMestre) - ID de um cadastro.
 
-Exemplo de Utilização - Cadastro de uma unidade de conversão, que possui uma moeda como referência (mestre)
+Exemplo de Utilização - 
 
 ## MestreDetalhe (IdentificadorBasico) - Entidade para relacionar dois cadastros.
 * Meste (cadastroMestre) - ID de um cadastro.
